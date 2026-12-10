@@ -4,9 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  // Served from GitHub Pages subpath (/samsv3/).
-  // When a custom domain (public/CNAME) is attached, switch base to "/".
-  base: "/samsv3/",
+  // Custom domain tvremotesamsung.site (public/CNAME) serves from the root.
+  // If the domain is ever removed, switch base back to "/samsv3/" or every asset 404s.
+  base: "/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 });
